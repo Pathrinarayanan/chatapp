@@ -1,23 +1,27 @@
-# XrossTalk
-XrossTalk - Chat, Explore, Network &amp; Feel Safe.
+# Chat app
 
-![app_symbol_2](https://user-images.githubusercontent.com/73980589/178442232-ff40fffa-0071-4707-ae7f-d88a546ff99b.png)
+Android chat client I built using Firebase for realtime messaging. Includes an emotion-style messaging experiment from earlier college project work (related to the Xrosstalk idea on my portfolio).
 
+## What I built
 
-App developed by students of IT - TCE.
+- Chat UI on Android (Java)
+- Firebase-backed realtime messaging setup
 
-Team:
-1. Pathri Narayanan N
-2. Thirumalai K G
-3. Arun S
-4. Tharun D
-5. Rahul Prasanna T S
+Personal / academic project — configure your own Firebase project to run it.
 
+## Stack
 
-Incharge:
-1. Dr. C. Deisy - hodit@tce.edu
-2. Mrs. C. V. Nisha Angeline - cvnait@tce.edu
-3. Dr. K. Indira - kiit@tce.edu
-4. Mrs. S. Karthiga - skait@tce.edu
+Java · Android SDK · Firebase
 
+## Run locally
 
+```bash
+git clone https://github.com/Pathrinarayanan/chatapp.git
+cd chatapp
+```
+
+Add your Firebase config, open in Android Studio, run.
+
+## Author
+
+[Pathrinarayanan](https://github.com/Pathrinarayanan) · [Portfolio](https://bathri-f531b.web.app/)
