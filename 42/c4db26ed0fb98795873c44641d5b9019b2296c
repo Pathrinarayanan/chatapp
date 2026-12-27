@@ -1,0 +1,27 @@
+.github/scripts/find-crash.js
+  s_b7e800b23268e8::t_937063387bed2d 1-111
+.github/workflows/crash-fix.yml
+  s_b7e800b23268e8::t_8b4cbd62419ea9 5-6
+  s_b7e800b23268e8::t_0ac2096e8f4588 1-4,7-167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "42c4db26ed0fb98795873c44641d5b9019b2296c",
+  "prompts": {},
+  "humans": {
+    "h_8560db14356d5d": {
+      "author": "Pathri N <pathrinarayananmdu@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_b7e800b23268e8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6615e15a-69c1-4ea9-9176-02a3aded51b8",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Pathri N <pathrinarayananmdu@gmail.com>"
+    }
+  }
+}
