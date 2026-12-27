@@ -192,7 +192,7 @@ public class messageActivity extends AppCompatActivity {
                                         break;
 
                                     }
-                                    case R.id.normalmood:{
+                                    case R.id.normal:{
                                         readMessages(myid, friendid, users.getImageURL());
                                         break;
 
