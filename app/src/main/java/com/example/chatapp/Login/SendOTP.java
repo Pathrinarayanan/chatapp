@@ -13,6 +13,7 @@ import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.chatapp.BuildConfig;
 import com.example.chatapp.R;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
@@ -50,8 +51,8 @@ public class SendOTP extends AppCompatActivity {
         email_field = findViewById(R.id.txtEmail);
         btnSendOTP = findViewById(R.id.btnSendOTP);
 
-        from_email = "noreplyxrosstalk@gmail.com";
-        from_email_password = "xross@talk";
+        from_email = BuildConfig.OTP_EMAIL;
+        from_email_password = BuildConfig.OTP_EMAIL_PASSWORD;
         auth = FirebaseAuth.getInstance();
 
         btnSendOTP.setOnClickListener(new View.OnClickListener() {
