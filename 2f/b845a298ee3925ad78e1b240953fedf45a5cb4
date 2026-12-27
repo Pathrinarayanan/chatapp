@@ -1,0 +1,12 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2fb845a298ee3925ad78e1b240953fedf45a5cb4",
+  "prompts": {},
+  "humans": {
+    "h_8560db14356d5d": {
+      "author": "Pathri N <pathrinarayananmdu@gmail.com>"
+    }
+  }
+}
