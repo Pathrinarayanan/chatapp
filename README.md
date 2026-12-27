@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.png" alt="Chat app banner" width="100%">
+</p>
+
 # Chat app
 
 Android chat client I built using Firebase for realtime messaging. Includes an emotion-style messaging experiment from earlier college project work (related to the Xrosstalk idea on my portfolio).
