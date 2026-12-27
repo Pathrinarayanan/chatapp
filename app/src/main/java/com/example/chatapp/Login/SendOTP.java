@@ -72,6 +72,10 @@ public class SendOTP extends AppCompatActivity {
                             .addOnCompleteListener(new OnCompleteListener<SignInMethodQueryResult>() {
                                 @Override
                                 public void onComplete(@NonNull Task<SignInMethodQueryResult> task) {
+                                    if (!task.isSuccessful()) {
+                                        Toast.makeText(SendOTP.this, "Network error. Please check your connection and try again.", Toast.LENGTH_LONG).show();
+                                        return;
+                                    }
 
                                     boolean isNewUser = task.getResult().getSignInMethods().isEmpty();
 
