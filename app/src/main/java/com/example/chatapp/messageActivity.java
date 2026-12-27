@@ -1,7 +1,6 @@
 package com.example.chatapp;
 
 
-import static com.firebase.ui.auth.AuthUI.TAG;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AlertDialog;
