@@ -1,7 +1,6 @@
 package com.example.chatapp;
 
 import static com.example.chatapp.R.*;
-import static com.firebase.ui.auth.AuthUI.getApplicationContext;
 
 import android.content.Context;
 import android.content.Intent;
